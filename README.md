@@ -2,7 +2,7 @@
 
 ### Electrical & Electronics Engineering | PCB Design | Embedded Systems
 
-I’m building my skills in electrical and electronics engineering through circuit design, PCB development, embedded systems, and practical technical documentation. I use GitHub to share what I’m learning, the decisions behind my designs, and the progress of each project.
+I’m building my skills in electrical and electronics engineering through circuit design, PCB development, embedded systems, AI automtion and practical technical documentation. I use GitHub to share what I’m learning, the decisions behind my designs, and the progress of each project.
 
 ## Areas I’m exploring
 
