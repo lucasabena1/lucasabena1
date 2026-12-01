@@ -23,7 +23,7 @@ Developing a portfolio of well-documented electronics projects, from early conce
 ## Connect
 
 - GitHub: [@lucasabena1](https://github.com/lucasabena1)
-- LinkedIn: [@lucasabena](www.linkedin.com/in/lucas-abena-991457351)
+- LinkedIn: [@lucasabena](https://www.linkedin.com/in/lucas-abena-991457351)
 - X: [@kuramszn](https://x.com/kuramszn)
 - Mail: [lucasabena1@gmail.com](lucasabena1@gmail.com)
   
