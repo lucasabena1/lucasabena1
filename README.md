@@ -1,4 +1,4 @@
-# Hi, I'm Lucas Abena 👋
+# Hi, I'm Lucas Abena
 
 ### Electrical & Electronics Engineering | PCB Design | Embedded Systems
 
@@ -23,17 +23,6 @@ Developing a portfolio of well-documented electronics projects, from early conce
 ## Connect
 
 - GitHub: [@lucasabena1](https://github.com/lucasabena1)
-
-**lucasabena1/lucasabena1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- LinkedIn: [@lucasabena](www.linkedin.com/in/lucas-abena-991457351)
+- X: [@kuramszn](https://x.com/kuramszn)
+  
