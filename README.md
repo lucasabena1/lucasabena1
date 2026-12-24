@@ -7,10 +7,12 @@ I’m building my skills in electrical and electronics engineering through circu
 ## Areas I’m exploring
 
 - PCB design and schematic capture with KiCad
+- Grid infrastructure maintenance
 - Embedded systems and microcontrollers
 - Instrumentation and data acquisition
 - Power electronics and energy systems
 - Engineering workflows and AI automation
+- Research and development
 
 ## How I document projects
 
