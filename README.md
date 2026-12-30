@@ -1,4 +1,4 @@
-# Hi, I'm Lucas Abena
+# Yo, I'm Lucas Abena
 
 ### Electrical & Electronics Engineering | PCB Design | Embedded Systems
 
