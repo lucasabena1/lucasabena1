@@ -1,6 +1,6 @@
 # Yo, I'm Lucas Abena
 
-### Electrical & Electronics Engineering | PCB Design | Embedded Systems
+### Electrical & Electronics Engineering | PCB Design | Grid Infrastructure
 
 I’m building my skills in electrical and electronics engineering through circuit design, PCB development, embedded systems, AI automation, and practical technical documentation. I use GitHub to share what I’m learning, the decisions behind my designs, and the progress of each project.
 
